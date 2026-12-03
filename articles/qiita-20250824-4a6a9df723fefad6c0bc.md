@@ -3,7 +3,7 @@ title: "『初めてのGo言語 第2版』読書＆学習ログ（第1〜2章）
 emoji: "😀"
 type: "tech"
 topics: [Go,読書,技術書,初学者向け,学習記録]
-published: false
+published: true
 ---
 # はじめに
 
