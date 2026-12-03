@@ -3,7 +3,7 @@ title: "Mac mini で Claude Code を3並列の常駐ワーカーにする — Do
 emoji: "🤖"
 type: "tech"
 topics: ["claude", "claudecode", "docker", "ai", "shell"]
-published: false
+published: true
 ---
 
 ## モチベーション

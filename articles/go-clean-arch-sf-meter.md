@@ -3,7 +3,7 @@ title: "Go 標準ライブラリだけで Clean Architecture — sf-meter-api �
 emoji: "🏗️"
 type: "tech"
 topics: ["go", "cleanarchitecture", "restapi", "postgresql", "test"]
-published: false
+published: true
 ---
 
 ## はじめに
