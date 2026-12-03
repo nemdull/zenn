@@ -1,5 +1,5 @@
 ---
-title: "Go 標準ライブラリだけで Clean Architecture — sf-meter-api の5層構成と、メモリ→PostgreSQL の差し替え"
+title: "Go 標準ライブラリだけで Clean Architecture — sf-meter-api の5層構成と DB の差し替え"
 emoji: "🏗️"
 type: "tech"
 topics: ["go", "cleanarchitecture", "restapi", "postgresql", "test"]
